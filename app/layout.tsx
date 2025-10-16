@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { ChatWidget } from "@/components/chat-widget"
 import { ServiceWorkerRegistration } from "@/components/service-worker-registration"
+import { ConfigProvider } from "@/lib/config/context"
 
 const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
