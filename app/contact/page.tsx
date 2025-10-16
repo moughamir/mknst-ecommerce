@@ -19,7 +19,7 @@ export default function ContactPage() {
           <div className="space-y-6">
             <div>
               <p className="mb-6 text-muted-foreground">
-                At <span className="font-semibold text-foreground">Mknst</span>, we're here to help with orders,
+                At <span className="font-semibold text-foreground">Tagra</span>, we're here to help with orders,
                 returns, product info, or warranty claims.
               </p>
             </div>
@@ -29,8 +29,8 @@ export default function ContactPage() {
                 <Mail className="mt-1 h-5 w-5 text-blue-600" />
                 <div>
                   <p className="font-medium">Email:</p>
-                  <a href="mailto:contact@mknst.com" className="text-muted-foreground hover:text-foreground">
-                    contact@mknst.com
+                  <a href="mailto:contact@tagra.com" className="text-muted-foreground hover:text-foreground">
+                    contact@tagra.com
                   </a>
                   <p className="text-sm text-muted-foreground">(respond within 24h, Mon–Fri)</p>
                 </div>
@@ -63,7 +63,7 @@ export default function ContactPage() {
 
             <div className="mt-8 flex items-center gap-2 rounded-lg bg-muted p-4">
               <span className="text-2xl">🌱</span>
-              <p className="text-sm font-medium">Mknst – Easy and reliable lawn care!</p>
+              <p className="text-sm font-medium">Tagra – Easy and reliable lawn care!</p>
             </div>
           </div>
         </div>

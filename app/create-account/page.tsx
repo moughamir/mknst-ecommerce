@@ -1,16 +1,21 @@
-"use client"
+"use client";
 
-import type React from "react"
-
-import { useState } from "react"
-import Link from "next/link"
-import { PageTemplate } from "@/components/page-template"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { Separator } from "@/components/ui/separator"
-import { Checkbox } from "@/components/ui/checkbox"
+import React, { useState } from "react";
+import Link from "next/link";
+import { PageTemplate } from "@/components/page-template";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Separator } from "@/components/ui/separator";
+import { Checkbox } from "@/components/ui/checkbox";
 
 export default function CreateAccountPage() {
   const [formData, setFormData] = useState({
@@ -19,24 +24,29 @@ export default function CreateAccountPage() {
     email: "",
     password: "",
     confirmPassword: "",
-  })
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    console.log("[v0] Account creation attempt:", formData)
-  }
+    e.preventDefault();
+    console.log("[v0] Account creation attempt:", formData);
+  };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setFormData({ ...formData, [e.target.id]: e.target.value })
-  }
+    setFormData({ ...formData, [e.target.id]: e.target.value });
+  };
 
   return (
-    <PageTemplate title="Create Account" description="Join Mknst and start shopping today">
+    <PageTemplate
+      title="Create Account"
+      description="Join Tagra and start shopping today"
+    >
       <div className="mx-auto max-w-md">
         <Card>
           <CardHeader>
             <CardTitle>Create Your Account</CardTitle>
-            <CardDescription>Fill in your details to get started</CardDescription>
+            <CardDescription>
+              Fill in your details to get started
+            </CardDescription>
           </CardHeader>
           <CardContent>
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -53,7 +63,13 @@ export default function CreateAccountPage() {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="lastName">Last Name</Label>
-                  <Input id="lastName" placeholder="Doe" value={formData.lastName} onChange={handleChange} required />
+                  <Input
+                    id="lastName"
+                    placeholder="Doe"
+                    value={formData.lastName}
+                    onChange={handleChange}
+                    required
+                  />
                 </div>
               </div>
               <div className="space-y-2">
@@ -77,7 +93,9 @@ export default function CreateAccountPage() {
                   onChange={handleChange}
                   required
                 />
-                <p className="text-xs text-muted-foreground">Must be at least 8 characters</p>
+                <p className="text-xs text-muted-foreground">
+                  Must be at least 8 characters
+                </p>
               </div>
               <div className="space-y-2">
                 <Label htmlFor="confirmPassword">Confirm Password</Label>
@@ -101,7 +119,10 @@ export default function CreateAccountPage() {
                     Terms of Service
                   </Link>{" "}
                   and{" "}
-                  <Link href="/privacy" className="text-primary hover:underline">
+                  <Link
+                    href="/privacy"
+                    className="text-primary hover:underline"
+                  >
                     Privacy Policy
                   </Link>
                 </label>
@@ -141,7 +162,11 @@ export default function CreateAccountPage() {
                 Google
               </Button>
               <Button variant="outline" className="w-full bg-transparent">
-                <svg className="mr-2 h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+                <svg
+                  className="mr-2 h-4 w-4"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
                   <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
                 </svg>
                 GitHub
@@ -151,7 +176,10 @@ export default function CreateAccountPage() {
           <CardFooter className="flex flex-col gap-2">
             <p className="text-center text-sm text-muted-foreground">
               Already have an account?{" "}
-              <Link href="/signin" className="font-medium text-primary hover:underline">
+              <Link
+                href="/signin"
+                className="font-medium text-primary hover:underline"
+              >
                 Sign in
               </Link>
             </p>
@@ -159,5 +187,5 @@ export default function CreateAccountPage() {
         </Card>
       </div>
     </PageTemplate>
-  )
+  );
 }

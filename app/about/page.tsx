@@ -12,9 +12,9 @@ export default function AboutPage() {
       <div className="mx-auto max-w-4xl space-y-12">
         {/* Welcome Section */}
         <section>
-          <h2 className="mb-4 text-2xl font-semibold">Welcome to Mknst!</h2>
+          <h2 className="mb-4 text-2xl font-semibold">Welcome to Tagra!</h2>
           <p className="text-muted-foreground">
-            At <span className="font-semibold text-foreground">Mknst</span>, we are passionate about helping you
+            At <span className="font-semibold text-foreground">Tagra</span>, we are passionate about helping you
             maintain a beautiful and well-kept lawn. We specialize in high-quality{" "}
             <span className="font-semibold text-foreground">lawn mowers</span> and garden equipment, designed for
             reliability, efficiency, and ease of use.
@@ -64,7 +64,7 @@ export default function AboutPage() {
 
         {/* Why Choose Mknst */}
         <section>
-          <h2 className="mb-4 text-2xl font-semibold">Why Choose Mknst?</h2>
+          <h2 className="mb-4 text-2xl font-semibold">Why Choose Tagra?</h2>
           <ul className="space-y-3 text-muted-foreground">
             <li className="flex gap-2">
               <span>•</span>
@@ -112,8 +112,8 @@ export default function AboutPage() {
               <Mail className="mt-1 h-5 w-5 text-blue-600" />
               <div>
                 <p className="font-medium">Email:</p>
-                <a href="mailto:contact@mknst.com" className="text-muted-foreground hover:text-foreground">
-                  contact@mknst.com
+                <a href="mailto:contact@tagra.com" className="text-muted-foreground hover:text-foreground">
+                  contact@tagra.com
                 </a>
               </div>
             </div>
@@ -146,7 +146,7 @@ export default function AboutPage() {
 
           <div className="mt-8 flex items-center gap-2 rounded-lg bg-muted p-4">
             <span className="text-2xl">🌱</span>
-            <p className="text-sm font-medium">Mknst – Making Lawn Care Easy, Efficient, and Enjoyable!</p>
+            <p className="text-sm font-medium">Tagra – Making Lawn Care Easy, Efficient, and Enjoyable!</p>
           </div>
         </section>
       </div>

@@ -23,7 +23,7 @@ export default function HomePage() {
 
       {/* Secondary Banner */}
       <HeroBanner
-        title="Why Mknst?"
+        title="Why Tagra?"
         description="We do things that are good for our mind, body and offering, superb support and a secure checkout you're in good hands."
         buttonText="Shop Now"
         buttonHref="/shop"

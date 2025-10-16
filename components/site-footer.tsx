@@ -96,7 +96,7 @@ export function SiteFooter() {
 
         {/* Bottom Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t pt-8 md:mt-12 md:flex-row">
-          <p className="text-sm text-muted-foreground">© 2025 Mknst.</p>
+          <p className="text-sm text-muted-foreground">© 2025 Tagra.</p>
           <div className="flex items-center gap-4">
             <Button variant="ghost" size="icon" className="h-9 w-9">
               <Facebook className="h-4 w-4" />

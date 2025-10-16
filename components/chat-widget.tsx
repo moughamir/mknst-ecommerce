@@ -63,7 +63,7 @@ export function ChatWidget() {
         <Card className="fixed bottom-24 right-6 z-50 w-[90vw] max-w-sm shadow-2xl md:w-96">
           <div className="flex items-center justify-between border-b bg-primary p-4 text-primary-foreground">
             <div>
-              <h3 className="font-semibold">Mknst Support</h3>
+              <h3 className="font-semibold">Tagra Support</h3>
               <p className="text-xs opacity-90">We typically reply in a few minutes</p>
             </div>
           </div>

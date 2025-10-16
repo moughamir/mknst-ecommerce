@@ -9,10 +9,10 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/shop", label: "Shop" },
+  { href: "/track-order", label: "Track Order" },
   { href: "/contact", label: "Contact" },
   { href: "/about", label: "About us" },
-  { href: "/track-order", label: "Track Order" },
-  { href: "/help", label: "Help & Settings" },
+  { href: "/settings", label: "Settings" },
 ]
 
 export function MobileNav() {
@@ -29,7 +29,7 @@ export function MobileNav() {
       <SheetContent side="left" className="w-[300px] sm:w-[400px]">
         <nav className="flex flex-col gap-4">
           <Link href="/" className="mb-4 text-xl font-semibold" onClick={() => setOpen(false)}>
-            Mknst
+            Tagra
           </Link>
           {navItems.map((item) => (
             <Link

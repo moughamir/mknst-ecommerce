@@ -5,6 +5,8 @@ import { CartDrawer } from "@/components/cart-drawer"
 import { AccountDialog } from "@/components/account-dialog"
 import { SearchCommand } from "@/components/search-command"
 import { MobileNav } from "@/components/mobile-nav"
+import { Button } from "@/components/ui/button"
+import { Settings } from "lucide-react"
 
 export function SiteHeader() {
   return (
@@ -23,6 +25,9 @@ export function SiteHeader() {
           <Link href="/shop" className="text-sm font-medium transition-colors hover:text-foreground/80">
             Shop
           </Link>
+          <Link href="/track-order" className="text-sm font-medium transition-colors hover:text-foreground/80">
+            Track Order
+          </Link>
           <Link href="/contact" className="text-sm font-medium transition-colors hover:text-foreground/80">
             Contact
           </Link>
@@ -33,13 +38,19 @@ export function SiteHeader() {
 
         {/* Centered Logo */}
         <Link href="/" className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-          <span className="text-lg font-semibold md:text-xl">Mknst</span>
+          <span className="text-lg font-semibold md:text-xl">Tagra</span>
         </Link>
 
         {/* Right Actions */}
         <div className="flex flex-1 items-center justify-end gap-2 md:gap-4">
           <SearchCommand />
           <AccountDialog />
+          <Button variant="ghost" size="icon" asChild>
+            <Link href="/settings">
+              <Settings className="h-[1.2rem] w-[1.2rem]" />
+              <span className="sr-only">Settings</span>
+            </Link>
+          </Button>
           <CartDrawer />
         </div>
       </div>
